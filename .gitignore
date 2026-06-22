@@ -1,32 +1,48 @@
-# Bytecode / cache
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
+
+# C extensions
 *.so
 
-# Virtualenv
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
 .venv/
 venv/
+ENV/
 env/
 
-# Local databases & artifacts (run-time only, never commit)
-database/*.db
-database/*.db-journal
-backups/
-bills/
-payment_slips/
-
-# Logs
-*.log
-app_errors.log*
-
-# IDE
+# IDEs and editors
 .vscode/
 .idea/
 *.swp
 *.swo
 .DS_Store
 
-# OS
-Thumbs.db
-ehthumbs.db
+# Project specific exclusions (runtime data & backups)
+database/*.db
+database/*.db-journal
+backups/
+bills/
+payment_slips/
+app_errors.log*
+*.log
